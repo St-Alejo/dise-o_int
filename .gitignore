@@ -43,3 +43,4 @@ services/ai/models/
 .taste-skill/
 infra/azure/build/
 .lighthouseci/
+.vercel

@@ -1,0 +1,18 @@
+{
+  "installCommand": "npm ci",
+  "buildCommand": "npm run build:types && npm run build -w web && node demo-tools/demo-inject.mjs apps/web/dist/web/browser",
+  "outputDirectory": "apps/web/dist/web/browser",
+  "rewrites": [
+    { "source": "/api/textures", "destination": "/api/textures.json" },
+    { "source": "/((?!api/|_demo/).*)", "destination": "/index.html" }
+  ],
+  "headers": [
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Cache-Control", "value": "public, max-age=86400" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"type":"https://interiores.dev/problems/unauthorized","title":"No autenticado","status":401,"detail":"Plano 3D ya no comparte esta casa","code":"unauthorized","instance":"/api/plano3d/links/44bec915-7ca6-481f-b993-b32e1842b931/house","requestId":"0260ca6dc1692b61151e38b49de4dd4c"}

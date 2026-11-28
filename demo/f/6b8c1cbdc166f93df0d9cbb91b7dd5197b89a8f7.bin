@@ -1,0 +1,1 @@
+{"type":"https://interiores.dev/problems/unauthorized","title":"No autenticado","status":401,"detail":"No hay sesión activa","code":"unauthorized","instance":"/api/auth/refresh","requestId":"f99d98537e62808f4917e74f7718fe05"}
