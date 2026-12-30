@@ -102,6 +102,7 @@ const REPO_URL = 'https://github.com/St-Alejo/dise-o_int';
           }
         </nav>
         <p class="foot-note">
+          Hecho por <a href="https://nexosumak.com" target="_blank" rel="noopener">NexoSumak</a>.
           Tus fotos: sin ubicación GPS, no entrenan modelos y se borran a las 24 h si no guardas el proyecto. Angular y three.js · NestJS,
           PostgreSQL y Redis · FastAPI. Proyecto final de Programación Orientada a Objetos ·
           <a [href]="repo" target="_blank" rel="noopener">Código en GitHub <app-icon name="external" /></a>
